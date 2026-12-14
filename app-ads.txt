@@ -14,3 +14,7 @@ google.com, pub-1306237465756584, DIRECT, f08c47fec0942fa0
 # - Western Dance Studio
 # - SourdoughCraft
 # - Texas History
+# - RomaniReady
+# - NaturalizeNow
+# - BibleSynopsis
+# - VitalCat
